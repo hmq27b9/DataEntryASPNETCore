@@ -2,14 +2,14 @@ using DataEntryApp.controllers;
 
 namespace DataEntryApp.routes
 {
-    public static class authRoutes
+    public static class AuthRoutes
     {
-        public static void map(WebApplication app)
+        public static void Map(WebApplication app)
         {
             var g = app.MapGroup("/api/auth");
-            g.MapPost("/login",  authController.login);
-            g.MapPost("/logout", authController.logout);
-            g.MapGet ("/me",     authController.me);
+            g.MapPost("/login",  AuthController.Login);
+            g.MapPost("/logout", AuthController.Logout);
+            g.MapGet ("/me",     AuthController.Me);
         }
     }
 }

@@ -1,12 +1,12 @@
 namespace DataEntryApp.models
 {
-    public class dataEntryPostgres
+    public class DataEntryPostgres
     {
-        public Guid id { get; set; }
-        public string fieldA { get; set; } = "";
-        public string fieldB { get; set; } = "";
-        public string? fieldC { get; set; }
-        public DateTime createdAt { get; set; }
-        public DateTime updatedAt { get; set; }
+        public Guid Id { get; set; }
+        public string FieldA { get; set; } = "";
+        public string FieldB { get; set; } = "";
+        public string? FieldC { get; set; }
+        public DateTime CreatedAt { get; set; }
+        public DateTime UpdatedAt { get; set; }
     }
 }

@@ -4,12 +4,12 @@ using System.Text;
 
 namespace DataEntryApp.middleware
 {
-    public class jwtAuthMiddleware
+    public class JwtAuthMiddleware
     {
         private readonly RequestDelegate _next;
         private readonly TokenValidationParameters _params;
 
-        public jwtAuthMiddleware(RequestDelegate next, IConfiguration cfg)
+        public JwtAuthMiddleware(RequestDelegate next, IConfiguration cfg)
         {
             _next = next;
             var secret = cfg["JWT_SECRET"]

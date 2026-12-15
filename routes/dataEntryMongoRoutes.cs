@@ -1,3 +1,4 @@
+// routes/dataEntryMongoRoutes.cs
 using DataEntryApp.controllers;
 
 namespace DataEntryApp.routes
@@ -11,7 +12,7 @@ namespace DataEntryApp.routes
                 ctx.Response.ContentType = "text/html";
                 return ctx.Response.SendFileAsync(
                     Path.Combine(app.Environment.ContentRootPath,
-                                 "views", "dataEntryMongoPages", "data-entry-mongo.html"));
+                                 "views", "dataEntryMongoPages", "dataEntryMongo.html"));
             });
 
             var g = app.MapGroup("/api/data-entry-mongo");

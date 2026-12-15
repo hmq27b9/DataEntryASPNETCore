@@ -1,3 +1,4 @@
+// models/dataEntryPostgres.cs
 namespace DataEntryApp.models
 {
     public class DataEntryPostgres

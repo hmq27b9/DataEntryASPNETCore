@@ -1,3 +1,4 @@
+// models/user.cs
 namespace DataEntryApp.models
 {
     public class User

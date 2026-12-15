@@ -1,3 +1,4 @@
+// config/postgresConfig.cs
 using Npgsql;
 
 namespace DataEntryApp.config

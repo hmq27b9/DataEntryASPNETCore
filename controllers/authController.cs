@@ -1,3 +1,4 @@
+// controllers/authController.cs
 using DataEntryApp.config;
 using DataEntryApp.models;
 using Konscious.Security.Cryptography;

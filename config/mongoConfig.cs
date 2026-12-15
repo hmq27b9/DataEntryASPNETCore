@@ -1,3 +1,4 @@
+// config/mongoConfig.cs
 using MongoDB.Driver;
 
 namespace DataEntryApp.config

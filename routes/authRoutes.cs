@@ -1,3 +1,4 @@
+// routes/authRoutes.cs
 using DataEntryApp.controllers;
 
 namespace DataEntryApp.routes

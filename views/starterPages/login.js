@@ -1,3 +1,4 @@
+// views/starterPages/login.js
 document.getElementById("loginForm").addEventListener("submit", async (e) => {
   e.preventDefault();
   const btn = document.getElementById("loginBtn");

@@ -5,76 +5,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Login</title>
-    <style>
-      * {
-        box-sizing: border-box;
-        margin: 0;
-        padding: 0;
-      }
-      body {
-        font-family:
-          system-ui,
-          -apple-system,
-          sans-serif;
-        color: #000;
-        background: #fff;
-      }
-      .main {
-        min-height: 100vh;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        padding: 2rem 1rem;
-      }
-      .form {
-        width: 100%;
-        max-width: 320px;
-        display: flex;
-        flex-direction: column;
-        gap: 1.25rem;
-      }
-      .title {
-        font-size: 1.25rem;
-        font-weight: 400;
-        letter-spacing: 0.02em;
-        margin-bottom: 0.5rem;
-      }
-      .label {
-        display: flex;
-        flex-direction: column;
-        gap: 0.5rem;
-        font-size: 0.75rem;
-        letter-spacing: 0.1em;
-        text-transform: uppercase;
-      }
-      .input {
-        padding: 0.6rem 0;
-        border: none;
-        border-bottom: 1px solid #000;
-        background: transparent;
-        font-size: 0.95rem;
-      }
-      .button {
-        margin-top: 0.5rem;
-        padding: 0.75rem 1rem;
-        background: #000;
-        color: #fff;
-        border: 1px solid #000;
-        font-size: 0.85rem;
-        letter-spacing: 0.1em;
-        text-transform: uppercase;
-        cursor: pointer;
-      }
-      .button:disabled {
-        opacity: 0.5;
-        cursor: not-allowed;
-      }
-      .error {
-        font-size: 0.8rem;
-        border-left: 2px solid #000;
-        padding-left: 0.75rem;
-      }
-    </style>
+    <link rel="stylesheet" href="/views/starterPages/login.css" />
   </head>
   <body>
     <main class="main">
@@ -105,41 +36,6 @@
       </form>
     </main>
 
-    <script>
-      document
-        .getElementById("loginForm")
-        .addEventListener("submit", async (e) => {
-          e.preventDefault();
-          const btn = document.getElementById("loginBtn");
-          const err = document.getElementById("loginError");
-          err.style.display = "none";
-          btn.disabled = true;
-          btn.textContent = "...";
-
-          const fd = new FormData(e.target);
-          try {
-            const res = await fetch("/api/auth/login", {
-              method: "POST",
-              headers: { "Content-Type": "application/json" },
-              credentials: "include",
-              body: JSON.stringify({
-                email: fd.get("email"),
-                password: fd.get("password"),
-              }),
-            });
-            const data = await res.json();
-            if (!res.ok || !data.token)
-              throw new Error(data.error || "Login failed");
-            localStorage.setItem("token", data.token);
-            window.location.href = "/dashboard";
-          } catch (ex) {
-            err.textContent = ex.message;
-            err.style.display = "block";
-          } finally {
-            btn.disabled = false;
-            btn.textContent = "continue";
-          }
-        });
-    </script>
+    <script src="/views/starterPages/login.js"></script>
   </body>
 </html>

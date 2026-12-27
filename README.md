@@ -1,1 +1,9 @@
+## .env
+JWT_SECRET= \
+JWT_ISSUER= \
+JWT_AUDIENCE= \
+POSTGRES_URI= \
+MONGODB_URI=
+
+## Test
 dotnet run
